@@ -42,7 +42,8 @@
       "redhat.vscode-yaml",
       "streetsidesoftware.code-spell-checker",
       "tyriar.sort-lines",
-      "usernamehw.errorlens"
+      "usernamehw.errorlens",
+      "vyomeshupadhyay.vscode-opencode"
     ],
     "profiles": {
       "Profile 10 - Java": [

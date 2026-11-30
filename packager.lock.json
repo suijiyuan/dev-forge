@@ -134,6 +134,14 @@
       "sha256": "c8686859442fc68db5ae4769812f39080822850752d7ddfeaaec76f1ed2c6748"
     },
     {
+      "id": "vyomeshupadhyay.vscode-opencode",
+      "version": "1.2.7",
+      "engine": "^1.95.0",
+      "target_platform": "universal",
+      "download_url": "https://vyomeshupadhyay.gallerycdn.vsassets.io/extensions/vyomeshupadhyay/vscode-opencode/1.2.7/1795963902913/Microsoft.VisualStudio.Services.VSIXPackage",
+      "sha256": "553ebb801c1be6496cc82323e4cee511c6ba8228fee08f05af8b73a864688335"
+    },
+    {
       "id": "hendiaome.vscode-maven-helper",
       "version": "1.1.1",
       "engine": "^1.60.0",
