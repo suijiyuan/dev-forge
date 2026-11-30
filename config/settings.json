@@ -1,5 +1,8 @@
 {
     "chat.titleBar.signIn.enabled": false,
+    "diffEditor.renderSideBySide": true,
+    "diffEditor.useInlineViewWhenSpaceIsLimited": false,
+    "editor.accessibilitySupport": "on",
     "editor.unicodeHighlight.allowedLocales": {
         "zh-hans": true
     },
@@ -25,6 +28,7 @@
     "python-envs.defaultEnvManager": "ms-python.python:conda",
     "python-envs.defaultPackageManager": "ms-python.python:conda",
     "redhat.telemetry.enabled": false,
+    "security.workspace.trust.untrustedFiles": "open",
     "terminal.integrated.defaultProfile.windows": "PowerShell",
     "terminal.integrated.inheritEnv": false,
     "terminal.integrated.initialHint": false,
