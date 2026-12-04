@@ -135,11 +135,11 @@
     },
     {
       "id": "vyomeshupadhyay.vscode-opencode",
-      "version": "1.2.9",
+      "version": "1.3.0",
       "engine": "^1.95.0",
       "target_platform": "universal",
-      "download_url": "https://vyomeshupadhyay.gallerycdn.vsassets.io/extensions/vyomeshupadhyay/vscode-opencode/1.2.9/1796201397285/Microsoft.VisualStudio.Services.VSIXPackage",
-      "sha256": "ac08fe10221cf0519af1931f21bebaae076038eddda8d3639de071724cd88971"
+      "download_url": "https://vyomeshupadhyay.gallerycdn.vsassets.io/extensions/vyomeshupadhyay/vscode-opencode/1.3.0/1796278002790/Microsoft.VisualStudio.Services.VSIXPackage",
+      "sha256": "b40a75bd055bdea265923dfbea4a6085324492d2a58df3b7f66d3f18610a555f"
     },
     {
       "id": "hendiaome.vscode-maven-helper",
@@ -167,11 +167,11 @@
     },
     {
       "id": "ms-vscode-remote.remote-containers",
-      "version": "0.481.0",
+      "version": "0.486.0",
       "engine": "^1.101.0",
       "target_platform": "universal",
-      "download_url": "https://ms-vscode-remote.gallerycdn.vsassets.io/extensions/ms-vscode-remote/remote-containers/0.481.0/1795609532798/Microsoft.VisualStudio.Services.VSIXPackage",
-      "sha256": "7e616354b8237b14101aae117195cf69f9995ae93cc2f5a95dc14eef1c903e9d"
+      "download_url": "https://ms-vscode-remote.gallerycdn.vsassets.io/extensions/ms-vscode-remote/remote-containers/0.486.0/1796293245404/Microsoft.VisualStudio.Services.VSIXPackage",
+      "sha256": "6721b7e6f9837c646afccc8648526df8d9b223688f5fbe76986fd40f51e3da7d"
     },
     {
       "id": "redhat.java",
@@ -311,11 +311,11 @@
     },
     {
       "id": "ms-python.vscode-python-envs",
-      "version": "1.44.0",
+      "version": "1.46.0",
       "engine": "^1.110.0-20260204",
       "target_platform": "win32-x64",
-      "download_url": "https://ms-python.gallerycdn.vsassets.io/extensions/ms-python/vscode-python-envs/1.44.0/1794865179791/Microsoft.VisualStudio.Services.VSIXPackage",
-      "sha256": "b656e82bf9db409144ba65e52e0c6dba58743a9010d6fbe97b717357d5751564"
+      "download_url": "https://ms-python.gallerycdn.vsassets.io/extensions/ms-python/vscode-python-envs/1.46.0/1796344488345/Microsoft.VisualStudio.Services.VSIXPackage",
+      "sha256": "3a8e0395c5ad601674efb84ca58a25ed30e8a2fb1735de20b587778fb817f16b"
     },
     {
       "id": "ms-toolsai.jupyter",
