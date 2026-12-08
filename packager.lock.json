@@ -110,6 +110,14 @@
       "sha256": "4bba62ccda962b720dcb0829e85cf4109c94e86653dcd39fd7500c3687ad8c60"
     },
     {
+      "id": "romixo.vscodium-mcp-server",
+      "version": "0.20.50",
+      "engine": "^1.99.0",
+      "target_platform": "universal",
+      "download_url": "https://Romixo.gallerycdn.vsassets.io/extensions/romixo/vscodium-mcp-server/0.20.50/1796337730971/Microsoft.VisualStudio.Services.VSIXPackage",
+      "sha256": "bdf23014a5a90ae3d18ee4c1d0387075adc5e08b7760342213b0dee6982e1590"
+    },
+    {
       "id": "streetsidesoftware.code-spell-checker",
       "version": "4.10.0",
       "engine": "^1.104.0",
