@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "target": {
-    "vscode_version": "1.149.0",
+    "vscode_version": "1.149.1",
     "arch": "x64"
   },
   "extensions": [
@@ -143,11 +143,11 @@
     },
     {
       "id": "vyomeshupadhyay.vscode-opencode",
-      "version": "1.3.4",
+      "version": "1.4.2",
       "engine": "^1.95.0",
       "target_platform": "universal",
-      "download_url": "https://vyomeshupadhyay.gallerycdn.vsassets.io/extensions/vyomeshupadhyay/vscode-opencode/1.3.4/1796714940757/Microsoft.VisualStudio.Services.VSIXPackage",
-      "sha256": "e64f1441873ad355762d2a39449f5ef0a384c9533abf46f7aa01dc5661ee0d46"
+      "download_url": "https://vyomeshupadhyay.gallerycdn.vsassets.io/extensions/vyomeshupadhyay/vscode-opencode/1.4.2/1796731293667/Microsoft.VisualStudio.Services.VSIXPackage",
+      "sha256": "188f8059c490f8c4d448e6ff20a889cab6a306b2acdebaac450eddd0d831539e"
     },
     {
       "id": "hendiaome.vscode-maven-helper",
@@ -199,11 +199,11 @@
     },
     {
       "id": "vmware.vscode-spring-boot",
-      "version": "2.4.1",
+      "version": "2.5.0",
       "engine": "^1.92.0",
       "target_platform": "universal",
-      "download_url": "https://vmware.gallerycdn.vsassets.io/extensions/vmware/vscode-spring-boot/2.4.1/1792064594621/Microsoft.VisualStudio.Services.VSIXPackage",
-      "sha256": "6971f2bbc513a944e7f907e48ec68f64848d689630d5616bf54ef0803349f6ed"
+      "download_url": "https://vmware.gallerycdn.vsassets.io/extensions/vmware/vscode-spring-boot/2.5.0/1796777204337/Microsoft.VisualStudio.Services.VSIXPackage",
+      "sha256": "afb237375fe2ed73734c49af2378c3b47c718f7694b6e381c5e523c70f38fa5d"
     },
     {
       "id": "vscjava.vscode-gradle",
