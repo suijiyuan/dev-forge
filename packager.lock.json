@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "target": {
-    "vscode_version": "1.149.1",
+    "vscode_version": "1.150.0",
     "arch": "x64"
   },
   "extensions": [
@@ -143,11 +143,11 @@
     },
     {
       "id": "vyomeshupadhyay.vscode-opencode",
-      "version": "1.4.2",
+      "version": "1.4.4",
       "engine": "^1.95.0",
       "target_platform": "universal",
-      "download_url": "https://vyomeshupadhyay.gallerycdn.vsassets.io/extensions/vyomeshupadhyay/vscode-opencode/1.4.2/1796731293667/Microsoft.VisualStudio.Services.VSIXPackage",
-      "sha256": "188f8059c490f8c4d448e6ff20a889cab6a306b2acdebaac450eddd0d831539e"
+      "download_url": "https://vyomeshupadhyay.gallerycdn.vsassets.io/extensions/vyomeshupadhyay/vscode-opencode/1.4.4/1796898335296/Microsoft.VisualStudio.Services.VSIXPackage",
+      "sha256": "192b2a2e92b108c5fd01ab3477272ec8eef0e9f74d694e5b85cc6061e8efdf39"
     },
     {
       "id": "hendiaome.vscode-maven-helper",
@@ -303,11 +303,11 @@
     },
     {
       "id": "ms-python.python",
-      "version": "2026.10.0",
+      "version": "2026.14.0",
       "engine": "^1.95.0",
       "target_platform": "win32-x64",
-      "download_url": "https://ms-python.gallerycdn.vsassets.io/extensions/ms-python/python/2026.10.0/1792013847058/Microsoft.VisualStudio.Services.VSIXPackage",
-      "sha256": "ab1c1bf0f5ab273118ca3218e62934a4030203cce2e4b24bb86f0f416de05768"
+      "download_url": "https://ms-python.gallerycdn.vsassets.io/extensions/ms-python/python/2026.14.0/1796855219801/Microsoft.VisualStudio.Services.VSIXPackage",
+      "sha256": "9266eeac75adc5760fd30d082a89b1498ccb55090c76d21bc1f5d91b39327a4f"
     },
     {
       "id": "ms-python.vscode-pylance",
