@@ -95,11 +95,11 @@
     },
     {
       "id": "redhat.vscode-xml",
-      "version": "0.30.0",
+      "version": "0.31.0",
       "engine": "^1.67.0",
       "target_platform": "win32-x64",
-      "download_url": "https://redhat.gallerycdn.vsassets.io/extensions/redhat/vscode-xml/0.30.0/1796050517926/Microsoft.VisualStudio.Services.VSIXPackage",
-      "sha256": "8a8d05383f99bd724e0bbeac3f2f2f4d8e807dc481ecba1bc75a7e9495732da4"
+      "download_url": "https://redhat.gallerycdn.vsassets.io/extensions/redhat/vscode-xml/0.31.0/1796920097837/Microsoft.VisualStudio.Services.VSIXPackage",
+      "sha256": "961c21a7807e230965c3f6fe0f8bb86f43793e91756779435832a8bca764d36b"
     },
     {
       "id": "redhat.vscode-yaml",
@@ -175,11 +175,11 @@
     },
     {
       "id": "ms-vscode-remote.remote-containers",
-      "version": "0.486.0",
+      "version": "0.489.0",
       "engine": "^1.101.0",
       "target_platform": "universal",
-      "download_url": "https://ms-vscode-remote.gallerycdn.vsassets.io/extensions/ms-vscode-remote/remote-containers/0.486.0/1796293245404/Microsoft.VisualStudio.Services.VSIXPackage",
-      "sha256": "6721b7e6f9837c646afccc8648526df8d9b223688f5fbe76986fd40f51e3da7d"
+      "download_url": "https://ms-vscode-remote.gallerycdn.vsassets.io/extensions/ms-vscode-remote/remote-containers/0.489.0/1796915942254/Microsoft.VisualStudio.Services.VSIXPackage",
+      "sha256": "ebac7b1d0f994cb75470ffb66aeee4cffa4e2b572f64fcf5e8baf208455c82ab"
     },
     {
       "id": "redhat.java",
@@ -287,11 +287,11 @@
     },
     {
       "id": "charliermarsh.ruff",
-      "version": "2026.98.0",
+      "version": "2026.100.0",
       "engine": "^1.91.0",
       "target_platform": "win32-x64",
-      "download_url": "https://charliermarsh.gallerycdn.vsassets.io/extensions/charliermarsh/ruff/2026.98.0/1795105325032/Microsoft.VisualStudio.Services.VSIXPackage",
-      "sha256": "30fe246ccd53820c09921fdfba99bd08642fc6691e7d533b85ef7e0df0132ece"
+      "download_url": "https://charliermarsh.gallerycdn.vsassets.io/extensions/charliermarsh/ruff/2026.100.0/1796920743524/Microsoft.VisualStudio.Services.VSIXPackage",
+      "sha256": "b0f2d1460ce86d4bb8919a899d4ab842527f0da08e327d79be07e1d4c214e526"
     },
     {
       "id": "ms-python.debugpy",
