@@ -7,11 +7,11 @@
   "extensions": [
     {
       "id": "eamodio.gitlens",
-      "version": "19.7.0",
+      "version": "19.8.0",
       "engine": "^1.101.0",
       "target_platform": "universal",
-      "download_url": "https://eamodio.gallerycdn.vsassets.io/extensions/eamodio/gitlens/19.7.0/1795553434022/Microsoft.VisualStudio.Services.VSIXPackage",
-      "sha256": "64fde16809dd66e2a02cebc82f556ed5e2f6e85b724a89f2b1ec9e146d7db3db"
+      "download_url": "https://eamodio.gallerycdn.vsassets.io/extensions/eamodio/gitlens/19.8.0/1797367859145/Microsoft.VisualStudio.Services.VSIXPackage",
+      "sha256": "98c13e19d2e305508a7f0e5355b714b2792fa6a7a91dd0c52cf37429b9b5da90"
     },
     {
       "id": "editorconfig.editorconfig",
@@ -143,11 +143,11 @@
     },
     {
       "id": "vyomeshupadhyay.vscode-opencode",
-      "version": "1.4.5",
+      "version": "1.4.7",
       "engine": "^1.95.0",
       "target_platform": "universal",
-      "download_url": "https://vyomeshupadhyay.gallerycdn.vsassets.io/extensions/vyomeshupadhyay/vscode-opencode/1.4.5/1797245831264/Microsoft.VisualStudio.Services.VSIXPackage",
-      "sha256": "fadcfb25dde263c4290200d4eb075596ff9e7fdc82109367e4a5c9ea6a09c9f9"
+      "download_url": "https://vyomeshupadhyay.gallerycdn.vsassets.io/extensions/vyomeshupadhyay/vscode-opencode/1.4.7/1797426000214/Microsoft.VisualStudio.Services.VSIXPackage",
+      "sha256": "029c509ddf97e9596a7c27b94b3c46af058b92de81214401ac83f367721ab5d5"
     },
     {
       "id": "hendiaome.vscode-maven-helper",
@@ -399,11 +399,11 @@
     },
     {
       "id": "vue.volar",
-      "version": "3.4.1",
+      "version": "3.4.2",
       "engine": "^1.88.0",
       "target_platform": "universal",
-      "download_url": "https://Vue.gallerycdn.vsassets.io/extensions/vue/volar/3.4.1/1796604518238/Microsoft.VisualStudio.Services.VSIXPackage",
-      "sha256": "760557e659a9032e3071c01e0bab410ba9f270dc9ad34333ded5bfd4dac09c96"
+      "download_url": "https://Vue.gallerycdn.vsassets.io/extensions/vue/volar/3.4.2/1797384225454/Microsoft.VisualStudio.Services.VSIXPackage",
+      "sha256": "2b0e838cb6f83c79e812a6b528630a08609d6e1af86e3012cbebad00184548ae"
     }
   ]
 }
