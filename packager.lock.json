@@ -143,11 +143,11 @@
     },
     {
       "id": "vyomeshupadhyay.vscode-opencode",
-      "version": "1.4.7",
+      "version": "1.4.8",
       "engine": "^1.95.0",
       "target_platform": "universal",
-      "download_url": "https://vyomeshupadhyay.gallerycdn.vsassets.io/extensions/vyomeshupadhyay/vscode-opencode/1.4.7/1797426000214/Microsoft.VisualStudio.Services.VSIXPackage",
-      "sha256": "029c509ddf97e9596a7c27b94b3c46af058b92de81214401ac83f367721ab5d5"
+      "download_url": "https://vyomeshupadhyay.gallerycdn.vsassets.io/extensions/vyomeshupadhyay/vscode-opencode/1.4.8/1797509810686/Microsoft.VisualStudio.Services.VSIXPackage",
+      "sha256": "bb2bdd68015b0aa9130932da4b1caec1c333e1a7928ada8a3e2d4529e9c11ada"
     },
     {
       "id": "hendiaome.vscode-maven-helper",
@@ -215,11 +215,11 @@
     },
     {
       "id": "vscjava.vscode-java-debug",
-      "version": "0.60.0",
+      "version": "0.60.1",
       "engine": "^1.95.0",
       "target_platform": "universal",
-      "download_url": "https://vscjava.gallerycdn.vsassets.io/extensions/vscjava/vscode-java-debug/0.60.0/1791977071441/Microsoft.VisualStudio.Services.VSIXPackage",
-      "sha256": "cc567d5ee8992ac34c2514c93c26bf009b72fb8fa65dbc00e42a4fe876c54b01"
+      "download_url": "https://vscjava.gallerycdn.vsassets.io/extensions/vscjava/vscode-java-debug/0.60.1/1797491948913/Microsoft.VisualStudio.Services.VSIXPackage",
+      "sha256": "8c8cca245bf5e23e91e2802d3446bc575ac4fb3c4dc569e87e55c50ddc79a8bb"
     },
     {
       "id": "vscjava.vscode-java-dependency",
@@ -263,11 +263,11 @@
     },
     {
       "id": "vscjava.vscode-spring-boot-dashboard",
-      "version": "0.15.0",
+      "version": "0.16.0",
       "engine": "^1.75.0",
       "target_platform": "universal",
-      "download_url": "https://vscjava.gallerycdn.vsassets.io/extensions/vscjava/vscode-spring-boot-dashboard/0.15.0/1792049995027/Microsoft.VisualStudio.Services.VSIXPackage",
-      "sha256": "8a4e894dfb3fcd6c4d1a96e0a1448b6b7824cd03a59c8127253e12b4d11b8e59"
+      "download_url": "https://vscjava.gallerycdn.vsassets.io/extensions/vscjava/vscode-spring-boot-dashboard/0.16.0/1797492373501/Microsoft.VisualStudio.Services.VSIXPackage",
+      "sha256": "b68969b5af846244ff22b39bc4cd00cf75659c89192de001ec6a38c02021cf02"
     },
     {
       "id": "vscjava.vscode-spring-initializr",
@@ -287,11 +287,11 @@
     },
     {
       "id": "charliermarsh.ruff",
-      "version": "2026.100.0",
+      "version": "2026.102.0",
       "engine": "^1.91.0",
       "target_platform": "win32-x64",
-      "download_url": "https://charliermarsh.gallerycdn.vsassets.io/extensions/charliermarsh/ruff/2026.100.0/1796920743524/Microsoft.VisualStudio.Services.VSIXPackage",
-      "sha256": "b0f2d1460ce86d4bb8919a899d4ab842527f0da08e327d79be07e1d4c214e526"
+      "download_url": "https://charliermarsh.gallerycdn.vsassets.io/extensions/charliermarsh/ruff/2026.102.0/1797530971901/Microsoft.VisualStudio.Services.VSIXPackage",
+      "sha256": "3f2d54e70de9f7461756a20221c8bf40f597bb41a72c69990116ef2a00cc85a2"
     },
     {
       "id": "ms-python.debugpy",
@@ -399,11 +399,11 @@
     },
     {
       "id": "vue.volar",
-      "version": "3.4.2",
+      "version": "3.4.3",
       "engine": "^1.88.0",
       "target_platform": "universal",
-      "download_url": "https://Vue.gallerycdn.vsassets.io/extensions/vue/volar/3.4.2/1797384225454/Microsoft.VisualStudio.Services.VSIXPackage",
-      "sha256": "2b0e838cb6f83c79e812a6b528630a08609d6e1af86e3012cbebad00184548ae"
+      "download_url": "https://Vue.gallerycdn.vsassets.io/extensions/vue/volar/3.4.3/1797497080102/Microsoft.VisualStudio.Services.VSIXPackage",
+      "sha256": "2b61cf2c8ced906699844feeee5778727e69e666eadc579adbd4211486a92cd5"
     }
   ]
 }
