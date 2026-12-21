@@ -399,11 +399,11 @@
     },
     {
       "id": "vue.volar",
-      "version": "3.4.3",
+      "version": "3.4.4",
       "engine": "^1.88.0",
       "target_platform": "universal",
-      "download_url": "https://Vue.gallerycdn.vsassets.io/extensions/vue/volar/3.4.3/1797497080102/Microsoft.VisualStudio.Services.VSIXPackage",
-      "sha256": "2b61cf2c8ced906699844feeee5778727e69e666eadc579adbd4211486a92cd5"
+      "download_url": "https://Vue.gallerycdn.vsassets.io/extensions/vue/volar/3.4.4/1797777351253/Microsoft.VisualStudio.Services.VSIXPackage",
+      "sha256": "561c53f24b9e8dee5c4ee4c7aabd9ffcf7cb4dcbae8fe44ca64fa2ecffb0d8e5"
     }
   ]
 }
