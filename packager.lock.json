@@ -143,11 +143,11 @@
     },
     {
       "id": "vyomeshupadhyay.vscode-opencode",
-      "version": "1.4.8",
+      "version": "1.5.0",
       "engine": "^1.95.0",
       "target_platform": "universal",
-      "download_url": "https://vyomeshupadhyay.gallerycdn.vsassets.io/extensions/vyomeshupadhyay/vscode-opencode/1.4.8/1797509810686/Microsoft.VisualStudio.Services.VSIXPackage",
-      "sha256": "bb2bdd68015b0aa9130932da4b1caec1c333e1a7928ada8a3e2d4529e9c11ada"
+      "download_url": "https://vyomeshupadhyay.gallerycdn.vsassets.io/extensions/vyomeshupadhyay/vscode-opencode/1.5.0/1797932609617/Microsoft.VisualStudio.Services.VSIXPackage",
+      "sha256": "39db4e6df45d8e7e76875a66e4ef8c98ba8ca4fe99a65b9c3f632430fa20b337"
     },
     {
       "id": "hendiaome.vscode-maven-helper",
